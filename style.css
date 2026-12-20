@@ -24,7 +24,7 @@ body {
 .links {
     display: flex;
     flex-direction: row;
-    gap: 8px;
+    gap: 36px;
 }
 
 ul {
@@ -41,19 +41,22 @@ a {
     background-color: #1F2937;
     color: white;
     display: flex;
-    justify-content: space-between;
-    gap: 8px;
+    justify-content: center;
+    
     padding: 48px;
     
 }
 .left {
     display: flex;
     flex-direction: column;
+    gap: 16px;
+    margin: 48px;
 }
 .hero-header {
     font-size: 48px;
     font-weight: 900;
     color: #F9FAF8;
+    gap: 16px;
 }
 
 .hero-text {
@@ -65,8 +68,12 @@ a {
     flex-shrink: 1;
 }
 
-.button {
+button {
     background-color: #3882F6;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 8px;
+    font-size: 18px;
 }
 
 .info {
@@ -78,7 +85,6 @@ a {
 
 .info-img {
     max-width: 400px;
-    flex-shrink: 1;
 }
 .title {
     justify-content: center;
