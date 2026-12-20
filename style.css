@@ -117,3 +117,7 @@ a {
 .author {
     align-self: flex-end;
 }
+
+.modal {
+    background-color: #3882F6;
+}
