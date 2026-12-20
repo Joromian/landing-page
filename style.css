@@ -1,0 +1,119 @@
+body {
+    font-family: Roboto, sans-serif;
+    width: auto;
+
+    
+.header {
+    background-color: #1F2937;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+    padding: 48px;
+    
+}
+.mountain {
+    max-width: 400px;
+}
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: grey;
+}
+
+.hero {
+    background-color: #1F2937;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 48px;
+    
+}
+.left {
+    display: flex;
+    flex-direction: column;
+}
+.hero-header {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.hero-text {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.mountain {
+    flex-shrink: 1;
+}
+
+.button {
+    background-color: #3882F6;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px;
+}
+
+.info-img {
+    max-width: 400px;
+    flex-shrink: 1;
+}
+.title {
+    justify-content: center;
+
+}
+
+.pic-info {
+    display: flex;
+    gap: 8px;
+    width: auto;
+    flex-shrink: 1;
+    
+}
+
+.one, .two, .three, .four {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 1;
+
+}
+.quote-block {
+    background-color: #E5E7EB;
+    color: #1F2937;
+    display: flex;
+    flex-direction: column;
+    padding: 48px;
+
+}
+
+.quote {
+    font-weight: 300;
+    font-style: italic;
+    font-size: 36px;
+}
+
+.author {
+    align-self: flex-end;
+}
